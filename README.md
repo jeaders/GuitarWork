@@ -50,7 +50,7 @@
 Altri dettagli:
 
 - **Chitarra disegnata in SVG** (acustica ed elettrica) con corde pizzicabili, animazione della pennata e dita sugli accordi.
-- **Three modi per suonare le corde**: tap sulla corda, trascinamento sulla chitarra o barra delle corde sotto lo strumento, tastiera del computer.
+- **Tre modi per suonare le corde**: tap sulla corda, trascinamento sulla chitarra o barra delle corde sotto lo strumento, tastiera del computer.
 - **Suono sintetizzato** con la Web Audio API: nessun campione da scaricare, nessun file audio nel repository.
 - **Salvataggio locale** di impostazioni e progressi, senza account né servizi esterni.
 - **Layout responsive** pensato prima per il telefono: aree di tocco da 44 px e nessun overflow orizzontale.
@@ -147,6 +147,6 @@ Tutto gira nel browser: l'audio è sintetizzato in locale, il microfono serve so
 
 ## Copyright
 
-© 2026 **Alex Mirici — Web Developer**. Tutti i diritti riservati.
+© 2026 **[Alex Mirici — Web Developer](https://github.com/jeaders)**. Tutti i diritti riservati.
 
-Il codice è pubblicato a scopo di consultazione e portafoglio; marchio, grafica e contenuti restano di proprietà dell'autore. Per usi diversi vedi [LICENSE](LICENSE) o scrivi all'autore tramite il repository.
+Il codice è pubblicato a scopo di consultazione e portafoglio; marchio, grafica e contenuti restano di proprietà dell'autore. Per usi diversi vedi [LICENSE](LICENSE).
