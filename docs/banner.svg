@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="GuitarWork — palestra interattiva per chitarra">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09071480"/>
+      <stop offset="0" stop-color="#090714"/>
+      <stop offset="0.55" stop-color="#100c26"/>
+      <stop offset="1" stop-color="#0a0919"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8f7dff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#8f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c6ff4f" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#c6ff4f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5ff2d0" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#5ff2d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#1c1740"/>
+      <stop offset="0.6" stop-color="#131029"/>
+      <stop offset="1" stop-color="#0b0a1c"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a1c12"/>
+      <stop offset="1" stop-color="#1b120b"/>
+    </linearGradient>
+    <linearGradient id="string" gradientUnits="userSpaceOnUse" x1="1030" y1="0" x2="1494" y2="0">
+      <stop offset="0" stop-color="#8b85a6"/>
+      <stop offset="0.3" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#d5cfe8"/>
+      <stop offset="1" stop-color="#9d97bd"/>
+    </linearGradient>
+    <linearGradient id="pick" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#e9ffb0"/>
+      <stop offset="0.55" stop-color="#c6ff4f"/>
+      <stop offset="1" stop-color="#5ff2d0"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c6ff4f"/>
+      <stop offset="0.45" stop-color="#5ff2d0"/>
+      <stop offset="1" stop-color="#8f7dff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <circle cx="1390" cy="20" r="380" fill="url(#glowViolet)"/>
+  <circle cx="150" cy="450" r="340" fill="url(#glowLime)"/>
+  <circle cx="1180" cy="430" r="280" fill="url(#glowTeal)"/>
+
+  <!-- trama discreta di tasti sullo sfondo -->
+  <g stroke="#b6adff" stroke-opacity="0.045" stroke-width="1">
+    <path d="M1180 0V420M1240 0V420M1306 0V420M1378 0V420M1457 0V420M1543 0V420"/>
+  </g>
+
+  <!-- pannello tastiera -->
+  <g>
+    <rect x="1006" y="86" width="512" height="248" rx="26" fill="url(#panel)"
+      stroke="#b6adff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <rect x="1030" y="112" width="464" height="196" rx="14" fill="url(#board)"/>
+    <g stroke="#f0e7d6" stroke-opacity="0.16" stroke-width="2">
+      <path d="M1116 112V308M1200 112V308M1272 112V308M1334 112V308M1388 112V308M1434 112V308"/>
+    </g>
+    <rect x="1058" y="112" width="9" height="196" rx="4" fill="#f0e7d6" fill-opacity="0.82"/>
+    <g stroke-linecap="round">
+      <path d="M1030 136H1494" stroke="url(#string)" stroke-width="2.6"/>
+      <path d="M1030 167H1494" stroke="url(#string)" stroke-width="2.2"/>
+      <path d="M1030 197H1494" stroke="url(#string)" stroke-width="1.9"/>
+      <path d="M1030 227H1494" stroke="url(#string)" stroke-width="1.6"/>
+      <path d="M1030 254H1494" stroke="url(#string)" stroke-width="1.3"/>
+      <path d="M1030 280H1494" stroke="url(#string)" stroke-width="1.1"/>
+    </g>
+    <g opacity="0.95">
+      <circle cx="1182" cy="197" r="13" fill="#c6ff4f" fill-opacity="0.22"/>
+      <circle cx="1182" cy="197" r="7" fill="#c6ff4f"/>
+      <path d="M1452 168c14 0 22 17 14 33c-6 17-19 17-25 0c-8-16 0-33 11-33z" fill="url(#pick)"/>
+    </g>
+  </g>
+
+  <!-- testo -->
+  <g font-family="Liberation Sans, DejaVu Sans, sans-serif">
+    <rect x="96" y="66" width="268" height="36" rx="18" fill="#c6ff4f" fill-opacity="0.08"
+      stroke="#c6ff4f" stroke-opacity="0.34" stroke-width="1.2"/>
+    <text x="118" y="90" font-size="14" font-weight="700" letter-spacing="3.4" fill="#c6ff4f">
+      PALESTRA DI CHITARRA
+    </text>
+    <text x="96" y="216" font-size="94" font-weight="700" letter-spacing="-3.6" fill="#f5f2ff">
+      Guitar<tspan fill="#c6ff4f">Work</tspan>
+    </text>
+    <text x="98" y="262" font-size="24" fill="#b6b0d8">
+      Accordi, scale, ritmo, orecchio e progressi — tutto nel browser.
+    </text>
+
+    <g font-size="15" font-weight="700" fill="#cfc9ee">
+      <rect x="96" y="298" width="98" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="145" y="323" text-anchor="middle">Accordi</text>
+      <rect x="204" y="298" width="84" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="246" y="323" text-anchor="middle">Scale</text>
+      <rect x="298" y="298" width="84" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="340" y="323" text-anchor="middle">Ritmo</text>
+      <rect x="392" y="298" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="456" y="323" text-anchor="middle">Accordatore</text>
+      <rect x="530" y="298" width="120" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="590" y="323" text-anchor="middle">Metronomo</text>
+      <rect x="660" y="298" width="112" height="38" rx="19" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.16"/>
+      <text x="716" y="323" text-anchor="middle">Progressi</text>
+    </g>
+  </g>
+
+  <rect y="416" width="1600" height="4" fill="url(#accentLine)"/>
+</svg>

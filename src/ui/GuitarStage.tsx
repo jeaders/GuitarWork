@@ -41,9 +41,11 @@ const BOARD_TOP = 132;
 const BOARD_BOTTOM = 219;
 const FRET_COUNT = 18;
 const BRIDGE_X = 150;
-/** Area sensibile attorno alle corde disegnate (in unità del viewBox). */
-const STRINGS_HIT_TOP = 112;
-const STRINGS_HIT_HEIGHT = 146;
+/** Area sensibile: quasi tutta la chitarra, così nessun tocco cade a vuoto. */
+const STRINGS_HIT_TOP = 30;
+const STRINGS_HIT_HEIGHT = 300;
+/** Passo del trascinamento su touch: una corda ogni ~26 px di dito, non 4. */
+const TOUCH_DRAG_STEP = 26;
 const SINGLE_MARKERS = [3, 5, 7, 9, 15, 17];
 const STRING_COUNT = STRINGS.length;
 const PEGS = [
@@ -114,6 +116,7 @@ export function GuitarStage({
   const stageRef = useRef<HTMLElement>(null);
   const hoveredRef = useRef(false);
   const stringsLast = useRef<number | null>(null);
+  const stringsStart = useRef<{ y: number; index: number } | null>(null);
 
   const pluck = useCallback(
     (stringIndex: number) => {
@@ -213,15 +216,24 @@ export function GuitarStage({
   const handleStringsDown = (event: ReactPointerEvent<SVGRectElement>) => {
     event.preventDefault();
     event.currentTarget.setPointerCapture(event.pointerId);
-    stringsLast.current = null;
     const index = stringAtClientY(event.clientY, event.currentTarget);
+    stringsStart.current = { y: event.clientY, index };
     stringsLast.current = index;
     pluck(index);
   };
 
   const handleStringsMove = (event: ReactPointerEvent<SVGRectElement>) => {
     if (!event.currentTarget.hasPointerCapture(event.pointerId)) return;
-    const index = stringAtClientY(event.clientY, event.currentTarget);
+    const start = stringsStart.current;
+    let index: number;
+    if (start && event.pointerType === 'touch') {
+      // Su touch il dito è grande: si conta il movimento in pixel, non in unità del
+      // disegno, così ogni corda si raggiunge con ~26 px di trascinamento.
+      const steps = Math.round((start.y - event.clientY) / TOUCH_DRAG_STEP);
+      index = Math.max(0, Math.min(STRING_COUNT - 1, start.index + steps));
+    } else {
+      index = stringAtClientY(event.clientY, event.currentTarget);
+    }
     if (index === stringsLast.current) return;
     stringsLast.current = index;
     pluck(index);
@@ -229,6 +241,7 @@ export function GuitarStage({
 
   const handleStringsUp = (event: ReactPointerEvent<SVGRectElement>) => {
     stringsLast.current = null;
+    stringsStart.current = null;
     if (event.currentTarget.hasPointerCapture(event.pointerId)) {
       event.currentTarget.releasePointerCapture(event.pointerId);
     }
@@ -572,9 +585,9 @@ export function GuitarStage({
           {/* Corde disegnate: tap e trascinamento verticale come su una chitarra vera */}
           <rect
             className="guitar-stage__strings-hit"
-            x={90}
+            x={60}
             y={STRINGS_HIT_TOP}
-            width={760}
+            width={880}
             height={STRINGS_HIT_HEIGHT}
             fill="transparent"
             aria-hidden="true"
