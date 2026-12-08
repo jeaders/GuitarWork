@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="GuitarWork">
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaffb0"/>
+      <stop offset="0.55" stop-color="#c6ff4f"/>
+      <stop offset="1" stop-color="#b8763a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#mark)"/>
+  <g fill="#0c1400">
+    <ellipse cx="178" cy="352" rx="47" ry="38" transform="rotate(-20 178 352)"/>
+    <ellipse cx="334" cy="314" rx="47" ry="38" transform="rotate(-20 334 314)"/>
+    <rect x="214" y="146" width="22" height="206" rx="11"/>
+    <rect x="370" y="108" width="22" height="206" rx="11"/>
+    <path d="M214 146 L392 108 L392 174 L214 212 Z"/>
+  </g>
+</svg>

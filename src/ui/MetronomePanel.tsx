@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { MAX_BPM, MIN_BPM } from '../domain/curriculum';
 import { audioEngine } from '../audio/engine';
 import { Metronome, type Subdivision } from '../audio/metronome';
+import { useWakeLock } from './useWakeLock';
 
 export interface MetronomePanelProps {
   readonly bpm: number;
@@ -21,6 +22,9 @@ export function MetronomePanel({ bpm, onBpmChange }: MetronomePanelProps) {
   const [error, setError] = useState<string | null>(null);
   const tapsRef = useRef<number[]>([]);
   const [tapCount, setTapCount] = useState(0);
+
+  // Con il metronomo in corsa lo schermo resta acceso.
+  useWakeLock(running);
 
   const stop = useCallback(() => {
     metronomeRef.current?.stop();

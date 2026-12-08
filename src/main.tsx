@@ -8,3 +8,10 @@ if (!container) {
 }
 
 createRoot(container).render(<App />);
+
+// Service worker solo in produzione: in sviluppo la cache romperebbe l'hot reload.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    void navigator.serviceWorker.register('/sw.js').catch(() => undefined);
+  });
+}

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="GuitarWork — palestra di chitarra">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0817"/>
+      <stop offset="0.55" stop-color="#120e28"/>
+      <stop offset="1" stop-color="#090814"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8f7dff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8f7dff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowLime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c6ff4f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#c6ff4f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5ff2d0" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#5ff2d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#1c1740"/>
+      <stop offset="0.6" stop-color="#131029"/>
+      <stop offset="1" stop-color="#0b0a1c"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a1c12"/>
+      <stop offset="1" stop-color="#1b120b"/>
+    </linearGradient>
+    <linearGradient id="string" gradientUnits="userSpaceOnUse" x1="714" y1="0" x2="1106" y2="0">
+      <stop offset="0" stop-color="#8b85a6"/>
+      <stop offset="0.3" stop-color="#ffffff"/>
+      <stop offset="0.7" stop-color="#d5cfe8"/>
+      <stop offset="1" stop-color="#9d97bd"/>
+    </linearGradient>
+    <linearGradient id="pick" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#e9ffb0"/>
+      <stop offset="0.55" stop-color="#c6ff4f"/>
+      <stop offset="1" stop-color="#5ff2d0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c6ff4f"/>
+      <stop offset="0.45" stop-color="#5ff2d0"/>
+      <stop offset="1" stop-color="#8f7dff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="40" r="360" fill="url(#glowViolet)"/>
+  <circle cx="120" cy="640" r="320" fill="url(#glowLime)"/>
+  <circle cx="880" cy="620" r="260" fill="url(#glowTeal)"/>
+
+  <!-- trama di tasti sullo sfondo -->
+  <g stroke="#b6adff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M880 0V630M940 0V630M1006 0V630M1078 0V630M1157 0V630"/>
+  </g>
+
+  <!-- pannello con la tastiera -->
+  <g>
+    <rect x="690" y="140" width="440" height="330" rx="28" fill="url(#panel)"
+      stroke="#b6adff" stroke-opacity="0.16" stroke-width="1.5"/>
+    <rect x="714" y="168" width="392" height="274" rx="16" fill="url(#board)"/>
+    <g stroke="#f0e7d6" stroke-opacity="0.16" stroke-width="2">
+      <path d="M800 168V442M872 168V442M932 168V442M984 168V442M1030 168V442M1068 168V442"/>
+    </g>
+    <rect x="740" y="168" width="9" height="274" rx="4" fill="#f0e7d6" fill-opacity="0.82"/>
+    <g stroke-linecap="round">
+      <path d="M714 186H1106" stroke="url(#string)" stroke-width="2.8"/>
+      <path d="M714 226H1106" stroke="url(#string)" stroke-width="2.4"/>
+      <path d="M714 266H1106" stroke="url(#string)" stroke-width="2"/>
+      <path d="M714 306H1106" stroke="url(#string)" stroke-width="1.7"/>
+      <path d="M714 346H1106" stroke="url(#string)" stroke-width="1.4"/>
+      <path d="M714 386H1106" stroke="url(#string)" stroke-width="1.2"/>
+    </g>
+    <g>
+      <circle cx="772" cy="266" r="16" fill="#c6ff4f" fill-opacity="0.2"/>
+      <circle cx="772" cy="266" r="8" fill="#c6ff4f"/>
+      <path d="M1062 236c16 0 25 19 16 37c-7 19-22 19-29 0c-9-18 0-37 13-37z" fill="url(#pick)"/>
+    </g>
+  </g>
+
+  <!-- testo -->
+  <g font-family="Liberation Sans, DejaVu Sans, sans-serif">
+    <rect x="88" y="86" width="286" height="38" rx="19" fill="#c6ff4f" fill-opacity="0.08"
+      stroke="#c6ff4f" stroke-opacity="0.34" stroke-width="1.2"/>
+    <text x="112" y="112" font-size="15" font-weight="700" letter-spacing="3.6" fill="#c6ff4f">
+      PALESTRA DI CHITARRA
+    </text>
+
+    <text x="86" y="252" font-size="100" font-weight="700" letter-spacing="-4" fill="#f5f2ff">
+      Guitar<tspan fill="#c6ff4f">Work</tspan>
+    </text>
+
+    <text x="90" y="310" font-size="27" fill="#b6b0d8">
+      Accordi, scale, ritmo e orecchio
+    </text>
+    <text x="90" y="348" font-size="27" fill="#b6b0d8">
+      in una web app, senza installare nulla.
+    </text>
+
+    <g font-size="17" font-weight="700" fill="#cfc9ee">
+      <rect x="90" y="410" width="112" height="44" rx="22" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.18"/>
+      <text x="146" y="438" text-anchor="middle">Accordi</text>
+      <rect x="214" y="410" width="96" height="44" rx="22" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.18"/>
+      <text x="262" y="438" text-anchor="middle">Scale</text>
+      <rect x="322" y="410" width="150" height="44" rx="22" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.18"/>
+      <text x="397" y="438" text-anchor="middle">Accordatore</text>
+      <rect x="484" y="410" width="152" height="44" rx="22" fill="#ffffff" fill-opacity="0.05"
+        stroke="#b6adff" stroke-opacity="0.18"/>
+      <text x="560" y="438" text-anchor="middle">Metronomo</text>
+    </g>
+
+    <text x="90" y="516" font-size="20" fill="#8f8ab0">
+      Corde suonabili con un tap, col trascinamento o con la tastiera.
+    </text>
+  </g>
+
+  <rect y="624" width="1200" height="6" fill="url(#accent)"/>
+</svg>

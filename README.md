@@ -47,6 +47,8 @@ Altri dettagli:
 - **Suono sintetizzato** con la Web Audio API: nessun campione da scaricare, nessun file audio nel repository.
 - **Salvataggio locale** di impostazioni e progressi, senza account né servizi esterni.
 - **Layout responsive** pensato prima per il telefono: navigazione a barra in basso e aree di tocco da 44 px.
+- **Installabile sul telefono (PWA)**: manifest, icone e service worker; dopo la prima visita accordi, metronomo e accordatore si aprono anche senza rete.
+- **Schermo sempre acceso** durante esercizi e metronomo, con la Screen Wake Lock dove il browser la supporta.
 
 ## Screenshot
 
@@ -106,11 +108,13 @@ Su [Netlify](https://www.netlify.com/) il repository è già pronto: le impostaz
 
 La build esegue anche `tsc --noEmit`, quindi un errore di tipo blocca il deploy invece di pubblicare una versione rotta.
 
+Le anteprime social (`og:image` e `og:url`) usano l'indirizzo che Netlify passa alla build tramite `URL` e `DEPLOY_PRIME_URL`: ogni deploy, comprese le preview, condivide la card giusta senza toccare i file. In locale puntano al dev server.
+
 ## Struttura del progetto
 
 ```
 GuitarWork/
-├── public/                  # immagini statiche
+├── public/                  # icone, manifest, card social e service worker
 ├── src/
 │   ├── audio/               # sintesi, metronomo, base, microfono e rilevamento intonazione
 │   ├── domain/              # accordi, scale, armonia, curriculum, punteggi, storage
@@ -119,7 +123,7 @@ GuitarWork/
 │   ├── App.tsx              # layout e navigazione
 │   ├── styles.css           # tema completo
 │   └── main.tsx
-├── docs/                    # banner e screenshot per questo README
+├── docs/                    # sorgenti SVG di banner, icona e card social, screenshot
 └── index.html
 ```
 

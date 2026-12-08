@@ -26,6 +26,7 @@ import { ChordDiagram } from './ChordDiagram';
 import { Fretboard } from './Fretboard';
 import { GuitarStage } from './GuitarStage';
 import { LatencyControl } from './LatencyControl';
+import { useWakeLock } from './useWakeLock';
 
 const COUNT_IN_BEATS = 4;
 
@@ -74,6 +75,9 @@ export function Practice({
   const [audioError, setAudioError] = useState<string | null>(null);
   const [live, setLive] = useState<{ midi: number; cents: number } | null>(null);
   const [guitarPulse, setGuitarPulse] = useState(0);
+
+  // Count-in ed esecuzione: lo schermo non deve spegnersi mentre si suona.
+  useWakeLock(phase === 'count-in' || phase === 'running');
 
   const timeline = useMemo(() => buildTimeline(exercise, bpm), [exercise, bpm]);
   const startRef = useRef(0);
