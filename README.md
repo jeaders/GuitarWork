@@ -2,14 +2,6 @@
   <img src="docs/banner.png" alt="GuitarWork — palestra interattiva per chitarra acustica ed elettrica" />
 </p>
 
-<p align="center">
-  <a href="#funzioni"><img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=white" alt="React 19" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/Vite-6-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite 6" /></a>
-  <a href="#test"><img src="https://img.shields.io/badge/Vitest-2-6da544?style=flat-square&logo=vitest&logoColor=white" alt="Vitest 2" /></a>
-  <a href="#copyright"><img src="https://img.shields.io/badge/licenza-tutti%20i%20diritti%20riservati-8f7dff?style=flat-square" alt="Licenza" /></a>
-</p>
-
 <h1 align="center">GuitarWork</h1>
 
 <p align="center">
@@ -18,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/chords.png" alt="Vista Accordi di GuitarWork con chitarra animata e diagrammi" width="880" />
+  <img src="docs/screenshots/chords.png" alt="Vista Accordi: chitarra suonabile, barra delle sei corde e libreria degli accordi" width="880" />
 </p>
 
 ---
@@ -50,16 +42,16 @@
 Altri dettagli:
 
 - **Chitarra disegnata in SVG** (acustica ed elettrica) con corde pizzicabili, animazione della pennata e dita sugli accordi.
-- **Tre modi per suonare le corde**: tap sulla corda, trascinamento sulla chitarra o barra delle corde sotto lo strumento, tastiera del computer.
+- **Quattro modi per suonare le corde**: tap sulla corda, trascinamento sulla chitarra, barra delle sei corde sotto lo strumento, tastiera del computer.
 - **Suono sintetizzato** con la Web Audio API: nessun campione da scaricare, nessun file audio nel repository.
 - **Salvataggio locale** di impostazioni e progressi, senza account né servizi esterni.
-- **Layout responsive** pensato prima per il telefono: aree di tocco da 44 px e nessun overflow orizzontale.
+- **Layout responsive** pensato prima per il telefono: navigazione a barra in basso e aree di tocco da 44 px.
 
 ## Screenshot
 
 <p align="center">
-  <img src="docs/screenshots/desktop.png" alt="Vista Pratica su desktop" width="49%" />
-  <img src="docs/screenshots/mobile.png" alt="Vista della chitarra su telefono" width="24%" />
+  <img src="docs/screenshots/desktop.png" alt="Vista Pratica su desktop: esercizi, microfono e chitarra" width="49%" />
+  <img src="docs/screenshots/mobile.png" alt="La scheda delle corde su telefono: chitarra, barra delle sei corde e tasti" width="24%" />
 </p>
 
 ## Stack
@@ -67,7 +59,7 @@ Altri dettagli:
 - **React 19** con TypeScript in modalità `strict`, nessuna libreria di stato esterna.
 - **Vite 6** per il dev server e la build.
 - **Vitest 2** per i test di dominio, audio e geometria degli accordi.
-- **CSS unico** (`src/styles.css`) con variabili, tema scuro "neon studio" e chitarra animata in SVG.
+- **CSS unico** (`src/styles.css`) con variabili e tema scuro indaco, accenti lime, viola e teal, chitarra animata in SVG.
 - Nessuna dipendenza di runtime oltre a React: audio, diagrammi e animazioni sono scritti a mano.
 
 ## Avvio rapido
@@ -123,7 +115,7 @@ GuitarWork/
 Sulla chitarra disegnata:
 
 - **Tap** su una corda: suona la corda più vicina al dito.
-- **Trascinamento** verticale: cambia corda mentre il dito scorre; su touch il passo è di circa 26 px per corda, così non serve mirare al pixel.
+- **Trascinamento**: con mouse o penna la corda segue il puntatore; con il dito si contano i pixel di spostamento dal punto di partenza (circa 26 px per corda), così non serve mirare al pixel.
 - **Barra delle corde**: sei celle da 44 px con nota e numero di corda, comode anche su schermo piccolo.
 
 Con la tastiera fisica (funziona per posizione del tasto, quindi anche su AZERTY e QWERTZ):
