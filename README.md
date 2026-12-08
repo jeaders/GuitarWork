@@ -22,6 +22,7 @@
 - [Stack](#stack)
 - [Avvio rapido](#avvio-rapido)
 - [Script](#script)
+- [Deploy](#deploy)
 - [Struttura del progetto](#struttura-del-progetto)
 - [Comandi di gioco](#comandi-di-gioco)
 - [Test](#test)
@@ -92,6 +93,18 @@ npm run preview  # anteprima della build
 | `npm run typecheck` | Solo controllo dei tipi (`tsc --noEmit`). |
 | `npm test` | Suite Vitest completa, una volta. |
 | `npm run test:watch` | Vitest in watch mode. |
+
+## Deploy
+
+Il progetto produce una build statica: nessun backend, nessuna variabile d'ambiente, nessun segreto da configurare.
+
+Su [Netlify](https://www.netlify.com/) il repository è già pronto: le impostazioni stanno in `netlify.toml`.
+
+1. Netlify → **Add new site** → **Import an existing project** → GitHub → `jeaders/GuitarWork`.
+2. Build command (`npm run build`) e publish directory (`dist`) vengono lette da `netlify.toml`, insieme a Node 22.
+3. **Deploy site**. Da quel momento ogni push su `main` aggiorna la produzione e ogni pull request genera una Deploy Preview.
+
+La build esegue anche `tsc --noEmit`, quindi un errore di tipo blocca il deploy invece di pubblicare una versione rotta.
 
 ## Struttura del progetto
 
